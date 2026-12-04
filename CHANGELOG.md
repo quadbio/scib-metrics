@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning][].
 
 ## Unreleased
 
+### Fixed
+
+- Fix {meth}`scib_metrics.benchmark.Benchmarker.plot_results_table` drawing the value of a short
+  aggregate score bar in white: the label sits after the bar, on the table background, and now
+  keeps the default text color.
+
 ## 0.6.3 (2026-11-10)
 
 ### Fixed
